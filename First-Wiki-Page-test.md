@@ -33,3 +33,11 @@ Only merge via UI.
 Use “Squash and Merge” or “Merge Commit” strategy (as per team standard).
 Delete the feature branch after merge.
 
+
+
+<meta charset="utf-8"><b style="font-weight:normal;" id="docs-internal-guid-9bc3c800-7fff-bf8f-c47b-b513088d571a"><div dir="ltr" style="margin-left:0pt;" align="left">
+a | b | c
+-- | -- | --
+d | e | f
+
+</div></b>
